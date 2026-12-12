@@ -1,0 +1,40 @@
+{
+  "name": "tenantly-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant SaaS API (Express, MongoDB, Socket.IO)",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "dev:mem": "cross-env USE_MEMORY_DB=true SEED_DEMO=true DEMO_MODE=true node src/server.js",
+    "seed": "node src/seed.js",
+    "test:report": "node scripts/test-report.mjs",
+    "test": "node --test --test-concurrency=1 --test-reporter=spec test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.13",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0",
+    "socket.io-client": "^4.8.4",
+    "supertest": "^7.3.2"
+  }
+}
